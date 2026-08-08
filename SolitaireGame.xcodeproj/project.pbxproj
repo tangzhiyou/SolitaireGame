@@ -1,0 +1,742 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1097C10E5D1103B402C6C8CE /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D247592EF3A6E0D6FC3C933 /* SettingsView.swift */; };
+		10C4AF8BD6FBC45F35DF59F9 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B964E07D8B65CA066387E22 /* StatisticsView.swift */; };
+		263001518528D80C5DD87F34 /* GameEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1AE98C12F3518ED56F40610 /* GameEngineTests.swift */; };
+		270AA97E4E727F69C88FE945 /* SolitaireGameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CAD6BBB3CA95C0D7961173D /* SolitaireGameApp.swift */; };
+		27B35B426F2EC9AE6D682D57 /* GameStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB6D1D671F118D501715351 /* GameStatistics.swift */; };
+		2E9AB75A1CAD979F9CBD2C47 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E6908C2E6C360981BDC827 /* StatisticsViewModel.swift */; };
+		366972EFB2152DD29BB589C5 /* GameBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62A73E5E6B036DA3A90A649D /* GameBoardView.swift */; };
+		3BF69C1187C52A71036056DC /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B964E07D8B65CA066387E22 /* StatisticsView.swift */; };
+		410F786A48B1833E71F51B38 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4CE9E119B4B97EE25A848B /* GameEngine.swift */; };
+		4AA0D0CF2993796ED7C40706 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D247592EF3A6E0D6FC3C933 /* SettingsView.swift */; };
+		50AAC68032D94D7E6C11E934 /* SolitaireGameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CAD6BBB3CA95C0D7961173D /* SolitaireGameApp.swift */; };
+		54C55EA6139171DF5767E44E /* GameMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = E87DC7957BCDA12B7DE14C4E /* GameMove.swift */; };
+		5672DCDE33C933946A1294EB /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4CE9E119B4B97EE25A848B /* GameEngine.swift */; };
+		5C5B22A601C8472D686250F6 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF8EC0268BB275CD4B1EF6AF /* Card.swift */; };
+		5F764385230C6EDE28353649 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB447CF2EF5AC0D21DB97643 /* GameViewModel.swift */; };
+		6EB89137FCB56D5A32D4B8EB /* GameConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3AB540C388D9F7219BDA16 /* GameConfig.swift */; };
+		7A9A528B211B52A3C7F3572D /* SolitaireGameUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDC9AF550A8CB4B2706BB55 /* SolitaireGameUITests.swift */; };
+		854A54DED6EDB60C55D1E28B /* GameBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62A73E5E6B036DA3A90A649D /* GameBoardView.swift */; };
+		8EF5BD2526A8206B349B8BED /* WinCelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B7427E6F6601F1B3022078 /* WinCelebrationView.swift */; };
+		B1C38AA4570C6B9E2D48738C /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 348F4BA690E7CFA0F4DACC9D /* CardView.swift */; };
+		B31FA531002714FEA1C2B96A /* WinCelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B7427E6F6601F1B3022078 /* WinCelebrationView.swift */; };
+		C0FD0E6DB821777294D81730 /* GameStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB6D1D671F118D501715351 /* GameStatistics.swift */; };
+		D2C44534D62A8CA5A80C269A /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB447CF2EF5AC0D21DB97643 /* GameViewModel.swift */; };
+		D446B03B45C448EE0453582F /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 348F4BA690E7CFA0F4DACC9D /* CardView.swift */; };
+		DCC1496447DF10EC2FBBB75D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299A587D2264056A287AFCBB /* ContentView.swift */; };
+		E569F74B75BCF2DFF456D729 /* GameMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = E87DC7957BCDA12B7DE14C4E /* GameMove.swift */; };
+		E6906FB5ED1A8A15F7EEB789 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E6908C2E6C360981BDC827 /* StatisticsViewModel.swift */; };
+		F169C60642DE61B471A3507A /* GameConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3AB540C388D9F7219BDA16 /* GameConfig.swift */; };
+		FE1009E0B2331017DAA164F2 /* StatisticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28A318588997DCB269D005D /* StatisticsTests.swift */; };
+		FFC0110520AA967BD76E802E /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF8EC0268BB275CD4B1EF6AF /* Card.swift */; };
+		FFC6B789FCFEFC0413A99AB0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299A587D2264056A287AFCBB /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81774277B4C6B78B10A950CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9D9DF8C03F409A9C1F8E8372 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DE21953E70931088D9F5554;
+			remoteInfo = SolitaireGame_iOS;
+		};
+		E3DA4F787484D2F7595DE1ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9D9DF8C03F409A9C1F8E8372 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DE21953E70931088D9F5554;
+			remoteInfo = SolitaireGame_iOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04E6908C2E6C360981BDC827 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		1B964E07D8B65CA066387E22 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		299A587D2264056A287AFCBB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		316898EDECC5FBE834D21CB3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		348F4BA690E7CFA0F4DACC9D /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		3E3AB540C388D9F7219BDA16 /* GameConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameConfig.swift; sourceTree = "<group>"; };
+		5C4CE9E119B4B97EE25A848B /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		62A73E5E6B036DA3A90A649D /* GameBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameBoardView.swift; sourceTree = "<group>"; };
+		7AE9CF271C4F95278BEB6408 /* SolitaireGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SolitaireGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D247592EF3A6E0D6FC3C933 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		94E51C706400107A62C94210 /* SolitaireGameUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SolitaireGameUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CAD6BBB3CA95C0D7961173D /* SolitaireGameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolitaireGameApp.swift; sourceTree = "<group>"; };
+		A1AE98C12F3518ED56F40610 /* GameEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngineTests.swift; sourceTree = "<group>"; };
+		AF263339E47331254B9AC1C5 /* SolitaireGameTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SolitaireGameTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF8EC0268BB275CD4B1EF6AF /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		B6B7427E6F6601F1B3022078 /* WinCelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WinCelebrationView.swift; sourceTree = "<group>"; };
+		BBB6D1D671F118D501715351 /* GameStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStatistics.swift; sourceTree = "<group>"; };
+		C78033B567E980A0E6443623 /* SolitaireGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SolitaireGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB447CF2EF5AC0D21DB97643 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		E87DC7957BCDA12B7DE14C4E /* GameMove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMove.swift; sourceTree = "<group>"; };
+		F28A318588997DCB269D005D /* StatisticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsTests.swift; sourceTree = "<group>"; };
+		FEDC9AF550A8CB4B2706BB55 /* SolitaireGameUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolitaireGameUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		26498E6F477FA8DA4A47674A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				348F4BA690E7CFA0F4DACC9D /* CardView.swift */,
+				299A587D2264056A287AFCBB /* ContentView.swift */,
+				62A73E5E6B036DA3A90A649D /* GameBoardView.swift */,
+				8D247592EF3A6E0D6FC3C933 /* SettingsView.swift */,
+				1B964E07D8B65CA066387E22 /* StatisticsView.swift */,
+				B6B7427E6F6601F1B3022078 /* WinCelebrationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3EA57D733768533812DD89C2 /* SolitaireGameTests */ = {
+			isa = PBXGroup;
+			children = (
+				A1AE98C12F3518ED56F40610 /* GameEngineTests.swift */,
+				F28A318588997DCB269D005D /* StatisticsTests.swift */,
+			);
+			path = SolitaireGameTests;
+			sourceTree = "<group>";
+		};
+		60D356C698E64170C34FD393 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7AE9CF271C4F95278BEB6408 /* SolitaireGame.app */,
+				C78033B567E980A0E6443623 /* SolitaireGame.app */,
+				AF263339E47331254B9AC1C5 /* SolitaireGameTests.xctest */,
+				94E51C706400107A62C94210 /* SolitaireGameUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		64AC403BA8D436077F28782F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DB447CF2EF5AC0D21DB97643 /* GameViewModel.swift */,
+				04E6908C2E6C360981BDC827 /* StatisticsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8300F4D1A9875A2F8C14ADD9 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				BBB6D1D671F118D501715351 /* GameStatistics.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		A52A27CA75AA8A08B1178578 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				5C4CE9E119B4B97EE25A848B /* GameEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		AF5E680B671BF153A2A0A72E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FACB1C4A1F25ECA8FF124988 /* App */,
+				A52A27CA75AA8A08B1178578 /* Engine */,
+				D388EB3F08FF70FE358048BE /* Models */,
+				8300F4D1A9875A2F8C14ADD9 /* Persistence */,
+				64AC403BA8D436077F28782F /* ViewModels */,
+				26498E6F477FA8DA4A47674A /* Views */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D239D79CD43B37F41CA78517 = {
+			isa = PBXGroup;
+			children = (
+				AF5E680B671BF153A2A0A72E /* Shared */,
+				3EA57D733768533812DD89C2 /* SolitaireGameTests */,
+				E4C1C8048457687473E4F778 /* SolitaireGameUITests */,
+				60D356C698E64170C34FD393 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D388EB3F08FF70FE358048BE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AF8EC0268BB275CD4B1EF6AF /* Card.swift */,
+				3E3AB540C388D9F7219BDA16 /* GameConfig.swift */,
+				E87DC7957BCDA12B7DE14C4E /* GameMove.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E4C1C8048457687473E4F778 /* SolitaireGameUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FEDC9AF550A8CB4B2706BB55 /* SolitaireGameUITests.swift */,
+			);
+			path = SolitaireGameUITests;
+			sourceTree = "<group>";
+		};
+		FACB1C4A1F25ECA8FF124988 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				316898EDECC5FBE834D21CB3 /* Info.plist */,
+				9CAD6BBB3CA95C0D7961173D /* SolitaireGameApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E1F8BE3E57640B3A3D124E9 /* SolitaireGameTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98CB48D23AFFD3C892B2E35C /* Build configuration list for PBXNativeTarget "SolitaireGameTests" */;
+			buildPhases = (
+				85DE56AC96AB7C7DACCBC439 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5AAA407BF1C94D9B609DC234 /* PBXTargetDependency */,
+			);
+			name = SolitaireGameTests;
+			packageProductDependencies = (
+			);
+			productName = SolitaireGameTests;
+			productReference = AF263339E47331254B9AC1C5 /* SolitaireGameTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4DE21953E70931088D9F5554 /* SolitaireGame_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B23FC083BE8D0062D87E0D6C /* Build configuration list for PBXNativeTarget "SolitaireGame_iOS" */;
+			buildPhases = (
+				F77E6EBF3D9346CA60842C39 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SolitaireGame_iOS;
+			packageProductDependencies = (
+			);
+			productName = SolitaireGame_iOS;
+			productReference = 7AE9CF271C4F95278BEB6408 /* SolitaireGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9C23D1448114A01CC0831A34 /* SolitaireGame_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 116F3C358D09F814531ED80C /* Build configuration list for PBXNativeTarget "SolitaireGame_macOS" */;
+			buildPhases = (
+				DA88046ECB7E74DC767A1863 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SolitaireGame_macOS;
+			packageProductDependencies = (
+			);
+			productName = SolitaireGame_macOS;
+			productReference = C78033B567E980A0E6443623 /* SolitaireGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DCCB82FB95B971194B2BFB64 /* SolitaireGameUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2992CC4B5ABDD021B152A8F0 /* Build configuration list for PBXNativeTarget "SolitaireGameUITests" */;
+			buildPhases = (
+				5D8B06018461F95F40BD2AE9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				869B38ACF652B9898315E4F1 /* PBXTargetDependency */,
+			);
+			name = SolitaireGameUITests;
+			packageProductDependencies = (
+			);
+			productName = SolitaireGameUITests;
+			productReference = 94E51C706400107A62C94210 /* SolitaireGameUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9D9DF8C03F409A9C1F8E8372 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					0E1F8BE3E57640B3A3D124E9 = {
+						DevelopmentTeam = "";
+					};
+					9C23D1448114A01CC0831A34 = {
+						DevelopmentTeam = "";
+					};
+					DCCB82FB95B971194B2BFB64 = {
+						DevelopmentTeam = "";
+						TestTargetID = 4DE21953E70931088D9F5554;
+					};
+				};
+			};
+			buildConfigurationList = EB160E1737A3751E7A753303 /* Build configuration list for PBXProject "SolitaireGame" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D239D79CD43B37F41CA78517;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 60D356C698E64170C34FD393 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4DE21953E70931088D9F5554 /* SolitaireGame_iOS */,
+				9C23D1448114A01CC0831A34 /* SolitaireGame_macOS */,
+				0E1F8BE3E57640B3A3D124E9 /* SolitaireGameTests */,
+				DCCB82FB95B971194B2BFB64 /* SolitaireGameUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5D8B06018461F95F40BD2AE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A9A528B211B52A3C7F3572D /* SolitaireGameUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85DE56AC96AB7C7DACCBC439 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				263001518528D80C5DD87F34 /* GameEngineTests.swift in Sources */,
+				FE1009E0B2331017DAA164F2 /* StatisticsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA88046ECB7E74DC767A1863 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C5B22A601C8472D686250F6 /* Card.swift in Sources */,
+				B1C38AA4570C6B9E2D48738C /* CardView.swift in Sources */,
+				FFC6B789FCFEFC0413A99AB0 /* ContentView.swift in Sources */,
+				854A54DED6EDB60C55D1E28B /* GameBoardView.swift in Sources */,
+				F169C60642DE61B471A3507A /* GameConfig.swift in Sources */,
+				410F786A48B1833E71F51B38 /* GameEngine.swift in Sources */,
+				54C55EA6139171DF5767E44E /* GameMove.swift in Sources */,
+				C0FD0E6DB821777294D81730 /* GameStatistics.swift in Sources */,
+				D2C44534D62A8CA5A80C269A /* GameViewModel.swift in Sources */,
+				1097C10E5D1103B402C6C8CE /* SettingsView.swift in Sources */,
+				270AA97E4E727F69C88FE945 /* SolitaireGameApp.swift in Sources */,
+				3BF69C1187C52A71036056DC /* StatisticsView.swift in Sources */,
+				E6906FB5ED1A8A15F7EEB789 /* StatisticsViewModel.swift in Sources */,
+				B31FA531002714FEA1C2B96A /* WinCelebrationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F77E6EBF3D9346CA60842C39 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FFC0110520AA967BD76E802E /* Card.swift in Sources */,
+				D446B03B45C448EE0453582F /* CardView.swift in Sources */,
+				DCC1496447DF10EC2FBBB75D /* ContentView.swift in Sources */,
+				366972EFB2152DD29BB589C5 /* GameBoardView.swift in Sources */,
+				6EB89137FCB56D5A32D4B8EB /* GameConfig.swift in Sources */,
+				5672DCDE33C933946A1294EB /* GameEngine.swift in Sources */,
+				E569F74B75BCF2DFF456D729 /* GameMove.swift in Sources */,
+				27B35B426F2EC9AE6D682D57 /* GameStatistics.swift in Sources */,
+				5F764385230C6EDE28353649 /* GameViewModel.swift in Sources */,
+				4AA0D0CF2993796ED7C40706 /* SettingsView.swift in Sources */,
+				50AAC68032D94D7E6C11E934 /* SolitaireGameApp.swift in Sources */,
+				10C4AF8BD6FBC45F35DF59F9 /* StatisticsView.swift in Sources */,
+				2E9AB75A1CAD979F9CBD2C47 /* StatisticsViewModel.swift in Sources */,
+				8EF5BD2526A8206B349B8BED /* WinCelebrationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5AAA407BF1C94D9B609DC234 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DE21953E70931088D9F5554 /* SolitaireGame_iOS */;
+			targetProxy = 81774277B4C6B78B10A950CA /* PBXContainerItemProxy */;
+		};
+		869B38ACF652B9898315E4F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DE21953E70931088D9F5554 /* SolitaireGame_iOS */;
+			targetProxy = E3DA4F787484D2F7595DE1ED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C2FF2D1CEF61E84A1F4B4A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3B83YL8U96;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Shared/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "纸牌";
+				INFOPLIST_KEY_CFBundleName = SolitaireGame;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tangzy.solitaire.game;
+				PRODUCT_NAME = SolitaireGame;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24CD54BF074E2B4BA5171C5B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3B83YL8U96;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Shared/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "纸牌";
+				INFOPLIST_KEY_CFBundleName = SolitaireGame;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tangzy.solitaire.game;
+				PRODUCT_NAME = SolitaireGame;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3C62A13FDAEA245AF3118918 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		829E70A14CD1A0C765BE3AD5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A81D6383E760CD7E338F91D8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Shared/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "纸牌";
+				INFOPLIST_KEY_CFBundleName = SolitaireGame;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.game;
+				PRODUCT_NAME = SolitaireGame;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		B4AE9D8E49831C60A00B33FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.game.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SolitaireGame_iOS;
+			};
+			name = Debug;
+		};
+		C262F5721325CCF5304681E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Shared/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "纸牌";
+				INFOPLIST_KEY_CFBundleName = SolitaireGame;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.game;
+				PRODUCT_NAME = SolitaireGame;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		CDC9F5D893F18B5625E0D061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.game.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SolitaireGame_iOS;
+			};
+			name = Release;
+		};
+		D7838C790E7329EFB8D02B93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.game.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SolitaireGame.app/SolitaireGame";
+			};
+			name = Debug;
+		};
+		FDEE4E66D7142FC8A7086C89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.solitaire.game.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SolitaireGame.app/SolitaireGame";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		116F3C358D09F814531ED80C /* Build configuration list for PBXNativeTarget "SolitaireGame_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A81D6383E760CD7E338F91D8 /* Debug */,
+				C262F5721325CCF5304681E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2992CC4B5ABDD021B152A8F0 /* Build configuration list for PBXNativeTarget "SolitaireGameUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4AE9D8E49831C60A00B33FF /* Debug */,
+				CDC9F5D893F18B5625E0D061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98CB48D23AFFD3C892B2E35C /* Build configuration list for PBXNativeTarget "SolitaireGameTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7838C790E7329EFB8D02B93 /* Debug */,
+				FDEE4E66D7142FC8A7086C89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B23FC083BE8D0062D87E0D6C /* Build configuration list for PBXNativeTarget "SolitaireGame_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C2FF2D1CEF61E84A1F4B4A3 /* Debug */,
+				24CD54BF074E2B4BA5171C5B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EB160E1737A3751E7A753303 /* Build configuration list for PBXProject "SolitaireGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C62A13FDAEA245AF3118918 /* Debug */,
+				829E70A14CD1A0C765BE3AD5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9D9DF8C03F409A9C1F8E8372 /* Project object */;
+}
