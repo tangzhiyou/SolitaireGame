@@ -1,0 +1,40 @@
+{
+  "source": "/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/GameBoardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "纸牌",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "撤销",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "自动完成",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 209
+        }
+      },
+      {
+        "comment": "",
+        "key": "新游戏",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 217
+        }
+      }
+    ]
+  },
+  "version": 1
+}

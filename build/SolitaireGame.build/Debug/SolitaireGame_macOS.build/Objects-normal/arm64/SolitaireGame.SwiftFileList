@@ -1,0 +1,14 @@
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Models/Card.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/CardView.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/ContentView.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/GameBoardView.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Models/GameConfig.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Engine/GameEngine.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Models/GameMove.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Persistence/GameStatistics.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/ViewModels/GameViewModel.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/SettingsView.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/App/SolitaireGameApp.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/StatisticsView.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/ViewModels/StatisticsViewModel.swift
+/Users/tangzhiyou/work-codes/qwen-code-test/SolitaireGame/Shared/Views/WinCelebrationView.swift

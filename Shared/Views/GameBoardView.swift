@@ -12,17 +12,20 @@ struct GameBoardView: View {
 
     var body: some View {
         GeometryReader { geo in
-            ScrollView {
+            ScrollView([.vertical, .horizontal]) {
                 VStack(spacing: 20) {
                     topRow
                     Divider().padding(.horizontal)
                     tableauRow
                 }
-                .padding()
-                .frame(minWidth: max(geo.size.width, 760), alignment: .topLeading)
+                .padding(.vertical, 20)
+                .padding(.horizontal, 24)
+                .frame(maxWidth: 720)
+                .frame(minWidth: geo.size.width, minHeight: geo.size.height, alignment: .top)
             }
             .scrollBounceBehavior(.basedOnSize)
             .background(backgroundGradient)
+            .onDrop(of: [.text], delegate: BackgroundDropDelegate(viewModel: viewModel))
             .overlay {
                 if viewModel.showWinCelebration {
                     WinCelebrationView(
@@ -84,7 +87,7 @@ struct GameBoardView: View {
                 let visibleCards = Array(viewModel.engine.waste.suffix(viewModel.engine.config.drawMode == .drawThree ? 3 : 1))
                 ForEach(Array(visibleCards.enumerated()), id: \.element.id) { offset, card in
                     CardView(card: card)
-                        .opacity(viewModel.isDragging(card: card) ? 0.01 : 1)
+                        .opacity(viewModel.isDragging(card: card) ? 0 : 1)
                         .offset(x: CGFloat(offset) * 18)
                         .zIndex(Double(offset))
                         .onTapGesture(count: 2) {
@@ -98,6 +101,8 @@ struct GameBoardView: View {
                             return NSItemProvider()
                         } preview: {
                             CardView(card: card, isDragging: true)
+                                .padding(12)
+                                .frame(width: 94, height: 124)
                         }
                 }
             }
@@ -128,7 +133,7 @@ struct GameBoardView: View {
     // MARK: - Tableau
 
     private var tableauRow: some View {
-        HStack(alignment: .top, spacing: 8) {
+        HStack(alignment: .top, spacing: 14) {
             ForEach(0..<7, id: \.self) { col in
                 tableauColumn(col)
             }
@@ -155,7 +160,7 @@ struct GameBoardView: View {
 
     private func cardInTableau(card: Card, column: Int, index: Int) -> some View {
         CardView(card: card)
-            .opacity(viewModel.isDragging(card: card) ? 0.01 : 1)
+            .opacity(viewModel.isDragging(card: card) ? 0 : 1)
             .onTapGesture(count: 2) {
                 if card.isFaceUp {
                     viewModel.handleDoubleTap(card: card)
@@ -253,11 +258,21 @@ private struct DragStackPreview: View {
                     .zIndex(Double(index))
             }
         }
-        .frame(width: 70, height: 100 + CGFloat(max(cards.count - 1, 0)) * faceUpOffset)
+        .padding(12)
+        .frame(width: 94, height: 100 + CGFloat(max(cards.count - 1, 0)) * faceUpOffset + 24)
     }
 }
 
 // MARK: - Drop Delegates
+
+struct BackgroundDropDelegate: DropDelegate {
+    let viewModel: GameViewModel
+
+    func performDrop(info: DropInfo) -> Bool {
+        viewModel.endDrag()
+        return false
+    }
+}
 
 struct TableauDropDelegate: DropDelegate {
     let column: Int
@@ -268,9 +283,7 @@ struct TableauDropDelegate: DropDelegate {
     }
 
     func dropEntered(info: DropInfo) {}
-    func dropExited(info: DropInfo) {
-        viewModel.endDrag()
-    }
+    func dropExited(info: DropInfo) {}
 }
 
 struct FoundationDropDelegate: DropDelegate {
@@ -282,7 +295,5 @@ struct FoundationDropDelegate: DropDelegate {
     }
 
     func dropEntered(info: DropInfo) {}
-    func dropExited(info: DropInfo) {
-        viewModel.endDrag()
-    }
+    func dropExited(info: DropInfo) {}
 }
